@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Bakuru Gayathri — B.Tech CSE Student & Frontend Web Developer (HTML, CSS, JavaScript). Projects, skills, education, resume, and contact." />
+  <title>Bakuru Gayathri — Portfolio</title>
+
+  <!-- Google Fonts: Fraunces (Display/Headings) + Outfit (Body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient cursor glow (desktop) -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">Gayathri<span class="dot-accent">.</span></a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about" data-section="about">About</a>
+        <a href="#skills" data-section="skills">Skills</a>
+        <a href="#education" data-section="education">Education</a>
+        <a href="#experience" data-section="experience">Experience</a>
+        <a href="#projects" data-section="projects">Projects</a>
+        <a href="#resume" data-section="resume">Resume</a>
+        <a href="#contact" data-section="contact">Contact</a>
+        <span class="ind" id="navIndicator" aria-hidden="true"></span>
+      </nav>
+
+      <button class="menu" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" x2="20" y1="6" y2="6"></line>
+          <line x1="4" x2="20" y1="12" y2="12"></line>
+          <line x1="4" x2="20" y1="18" y2="18"></line>
+        </svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Drawer -->
+    <nav class="nav-mobile" id="mobileNav" aria-label="Mobile navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="blob b1" aria-hidden="true"></div>
+      <div class="blob b2" aria-hidden="true"></div>
+
+      <div class="hero-grid">
+        <div class="hero-text reveal">
+          <div class="live">
+            <span class="pulse" aria-hidden="true"></span>
+            <span>OPEN TO OPPORTUNITIES</span>
+          </div>
+
+          <p class="hi">Hello, I’m</p>
+          <h1>Bakuru Gayathri</h1>
+
+          <p class="role" aria-live="polite">
+            <span id="typewriter">Web Developer &amp; Salesforce Developer</span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="lead">
+            Web Developer and Salesforce Developer at ITDA, and B.Tech CSE graduate from Chaitanya Engineering College — building clean, responsive, and user-friendly web experiences.
+          </p>
+
+          <div class="cta">
+            <a href="#resume" class="btn primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" x2="12" y1="15" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#projects" class="btn ghost">
+              <span>View My Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+
+          <div class="social" aria-label="Social links">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+            </a>
+            <a href="mailto:gayathribakuru656@gmail.com" aria-label="Email Gayathri">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="photo">
+            <div class="photo-inner">
+              <!-- Replace the SVG/initials block below with <img src="assets/gayathri.jpg" alt="Gayathri" /> when you add your photo -->
+              <div class="initials" aria-label="Bakuru Gayathri portrait placeholder">
+                <span class="monogram">BG</span>
+                <span class="monogram-sub">Bakuru Gayathri</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 — ABOUT -->
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <p class="kicker">01 — INTRO</p>
+        <h2>About me</h2>
+      </div>
+
+      <div class="grid2">
+        <article class="card reveal">
+          <h3>Profile</h3>
+          <p>
+            I am Bakuru Gayathri, working as a Web Developer and Salesforce Developer at ITDA, with a Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering from Chaitanya Engineering College.
+          </p>
+          <p class="mt-sm">
+            I enjoy building clean, responsive websites with HTML, CSS, and JavaScript alongside developing and supporting Salesforce solutions that simplify workflows and serve users reliably.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <h3>Career interests</h3>
+          <ul class="bullet-list">
+            <li>Responsive frontend web development with HTML, CSS, and JavaScript</li>
+            <li>Salesforce platform development and CRM workflow solutions</li>
+            <li>Public-service portals and clean, accessible user interfaces</li>
+          </ul>
+
+          <h3 class="mt-md">Also</h3>
+          <p class="meta-line"><strong>Current Role:</strong> Web Developer &amp; Salesforce Developer at ITDA (1.5 years experience in Salesforce)</p>
+          <p class="meta-line"><strong>Location:</strong> Y. Bakuru Village, Hukumpeta Mandal, ASR District</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 02 — TECHNICAL SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-head reveal">
+        <p class="kicker">02 — STACK</p>
+        <h2>Technical skills</h2>
+      </div>
+
+      <div class="grid3">
+        <article class="card reveal">
+          <h3 class="icon-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            <span>Core Web Technologies</span>
+          </h3>
+          <div class="chips">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Semantic HTML</span>
+            <span>Responsive Design</span>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <h3 class="icon-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            <span>Styling &amp; Interactivity</span>
+          </h3>
+          <div class="chips">
+            <span>Flexbox &amp; CSS Grid</span>
+            <span>DOM Manipulation</span>
+            <span>CSS Animations</span>
+            <span>Form Validation</span>
+            <span>UI Layout</span>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <h3 class="icon-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            <span>Salesforce &amp; Tools</span>
+          </h3>
+          <div class="chips">
+            <span>Salesforce</span>
+            <span>VS Code</span>
+            <span>Git &amp; GitHub</span>
+            <span>Chrome DevTools</span>
+            <span>Problem Solving</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 — EDUCATION & TRAINING -->
+    <section id="education" class="section">
+      <div class="section-head reveal">
+        <p class="kicker">03 — PATH</p>
+        <h2>Education &amp; training</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item card reveal">
+          <span class="dot" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </span>
+          <h3>Bachelor of Technology (B.Tech) — Computer Science &amp; Engineering (CSE)</h3>
+          <p class="org">Chaitanya Engineering College</p>
+          <p class="meta">CGPA 7.74</p>
+        </article>
+
+        <article class="tl-item card reveal">
+          <span class="dot" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </span>
+          <h3>Intermediate / Higher Secondary</h3>
+          <p class="org">College of Excellence</p>
+          <p class="meta">2020 · CGPA 9.13</p>
+        </article>
+
+        <article class="tl-item card reveal">
+          <span class="dot" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </span>
+          <h3>Secondary School (SSC)</h3>
+          <p class="org">School of Excellence</p>
+          <p class="meta">2018 · CGPA 9.3</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 — WORK EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="section-head reveal">
+        <p class="kicker">04 — WORK</p>
+        <h2>Work experience</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item card reveal">
+          <span class="dot" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+            </svg>
+          </span>
+          <h3>Web Developer &amp; Salesforce Developer</h3>
+          <p class="org">ITDA</p>
+          <p class="meta">1.5 years of experience in Salesforce Development · Current Role</p>
+          <ul class="bullet-list">
+            <li>Building and maintaining responsive web interfaces using HTML, CSS, and JavaScript.</li>
+            <li>Developing and supporting Salesforce platform solutions and workflows for ITDA operations.</li>
+            <li>Collaborating with teams to deliver clear, reliable digital tools and portals.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 — PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <p class="kicker">05 — BUILD</p>
+        <h2>Projects</h2>
+      </div>
+
+      <div class="grid2">
+        <article class="card proj lift reveal">
+          <div class="shot">
+            <span>Chocolate Website</span>
+          </div>
+          <h3>Chocolate Storefront Website</h3>
+          <p class="proj-desc">
+            A rich, responsive chocolate shop website showcasing handcrafted collections, flavor details, gift boxes, and interactive selection states.
+          </p>
+          <div class="chips">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Responsive UI</span>
+          </div>
+          <div class="cta sm">
+            <button type="button" class="btn primary proj-preview-btn" data-project="Chocolate Storefront Website" data-summary="A rich, responsive chocolate storefront built with HTML, CSS, and JavaScript featuring curated truffle collections, flavor cards, and interactive order/cart previews.">
+              <span>View Project</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" x2="21" y1="14" y2="3"></line>
+              </svg>
+            </button>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn ghost">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+              <span>Source Code</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="card proj lift reveal">
+          <div class="shot">
+            <span>Restaurant</span>
+          </div>
+          <h3>Restaurant Website</h3>
+          <p class="proj-desc">
+            A modern restaurant web experience featuring categorized menus, chef specials, dining gallery, and interactive table reservation validation.
+          </p>
+          <div class="chips">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Form Validation</span>
+          </div>
+          <div class="cta sm">
+            <button type="button" class="btn primary proj-preview-btn" data-project="Restaurant Website" data-summary="Responsive dining website built with HTML, CSS, and JavaScript featuring filterable menu sections, featured dishes, and table booking form validation.">
+              <span>View Project</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" x2="21" y1="14" y2="3"></line>
+              </svg>
+            </button>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn ghost">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+              <span>Source Code</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="card proj lift reveal">
+          <div class="shot">
+            <span>Ice Cream Parlour</span>
+          </div>
+          <h3>Ice Cream Parlour Website</h3>
+          <p class="proj-desc">
+            A vibrant ice cream parlour website showcasing signature scoops, sundae combos, flavor cards, and smooth mobile-first navigation.
+          </p>
+          <div class="chips">
+            <span>HTML</span>
+            <span>CSS Grid</span>
+            <span>JavaScript</span>
+            <span>UI Design</span>
+          </div>
+          <div class="cta sm">
+            <button type="button" class="btn primary proj-preview-btn" data-project="Ice Cream Parlour Website" data-summary="Colorful ice cream parlour website created with HTML, CSS Grid, and JavaScript featuring flavor showcases, seasonal specials, and interactive menu cards.">
+              <span>View Project</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" x2="21" y1="14" y2="3"></line>
+              </svg>
+            </button>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn ghost">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+              <span>Source Code</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="card proj lift reveal">
+          <div class="shot">
+            <span>Farm Plus</span>
+          </div>
+          <h3>Farm Plus — Grievance Portal</h3>
+          <p class="proj-desc">
+            A dedicated farmer grievance web portal allowing users to submit agricultural complaints, categorize issues, and track resolution status clearly.
+          </p>
+          <div class="chips">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>DOM API</span>
+          </div>
+          <div class="cta sm">
+            <button type="button" class="btn primary proj-preview-btn" data-project="Farm Plus — Grievance Portal" data-summary="Farmer grievance web portal built with HTML, CSS, and JavaScript enabling structured complaint submission, issue categorization, and clear status tracking.">
+              <span>View Project</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" x2="21" y1="14" y2="3"></line>
+              </svg>
+            </button>
+            <span class="btn off" title="Add your GitHub repository link in index.html">Source: add link</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 06 — RESUME -->
+    <section id="resume" class="section">
+      <div class="section-head reveal">
+        <p class="kicker">06 — RESUME</p>
+        <h2>Resume</h2>
+      </div>
+
+      <article class="card resume-card reveal">
+        <div class="resume-top">
+          <div>
+            <h3>Bakuru Gayathri — Curriculum Vitae</h3>
+            <p class="muted">A quick overview of skills, education, and project experience. Print or save as PDF, or link your own PDF file.</p>
+          </div>
+          <div class="cta sm">
+            <button type="button" class="btn primary" id="printResumeBtn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" x2="12" y1="15" y2="3"></line>
+              </svg>
+              <span>Save / Print Resume</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="resume-sheet">
+          <div class="resume-sheet-head">
+            <div>
+              <h4>Bakuru Gayathri</h4>
+              <p>Web Developer &amp; Salesforce Developer at ITDA · B.Tech CSE</p>
+            </div>
+            <div class="resume-contact-mini">
+              <span>gayathribakuru656@gmail.com</span>
+              <span>9182364670</span>
+              <span>Y. Bakuru Village, Hukumpeta Mandal, ASR District</span>
+            </div>
+          </div>
+
+          <div class="resume-cols">
+            <div>
+              <h5>Summary</h5>
+              <p>Web Developer and Salesforce Developer at ITDA with a B.Tech in CSE from Chaitanya Engineering College, focused on clean HTML, CSS, JavaScript, and Salesforce solutions.</p>
+
+              <h5>Experience</h5>
+              <p><strong>Web Developer &amp; Salesforce Developer</strong> — ITDA (1.5 years experience in Salesforce Development)</p>
+            </div>
+
+            <div>
+              <h5>Education</h5>
+              <p><strong>B.Tech in CSE</strong> — Chaitanya Engineering College (CGPA 7.74)</p>
+              <p><strong>Intermediate</strong> — College of Excellence (2020 · CGPA 9.13)</p>
+              <p><strong>SSC</strong> — School of Excellence (2018 · CGPA 9.3)</p>
+
+              <h5>Core Stack</h5>
+              <p>HTML5, CSS3, JavaScript, Salesforce, Responsive Web Design, Git &amp; GitHub</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 07 — CONTACT -->
+    <section id="contact" class="section">
+      <div class="section-head reveal">
+        <p class="kicker">07 — HELLO</p>
+        <h2>Contact</h2>
+      </div>
+
+      <div class="grid2">
+        <article class="card reveal">
+          <h3>Get in touch</h3>
+          <p class="muted mb-md">
+            Whether you have an opportunity, a project idea, or just want to connect, feel free to reach out.
+          </p>
+
+          <div class="contact-rows">
+            <div class="row">
+              <span class="row-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </span>
+              <div>
+                <span class="row-label">Email</span>
+                <a href="mailto:gayathribakuru656@gmail.com">gayathribakuru656@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="row">
+              <span class="row-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <div>
+                <span class="row-label">Phone</span>
+                <a href="tel:+919182364670">9182364670</a>
+              </div>
+            </div>
+
+            <div class="row">
+              <span class="row-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div>
+                <span class="row-label">Location</span>
+                <span>Y. Bakuru Village, Hukumpeta Mandal, ASR District</span>
+              </div>
+            </div>
+
+            <div class="row">
+              <span class="row-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+              </span>
+              <div>
+                <span class="row-label">GitHub</span>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com/gayathri</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" placeholder="What is this regarding?" required />
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn primary full">
+              <span>Send message</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+              </svg>
+            </button>
+
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Quick-Preview Modal (for placeholder "View Project" buttons) -->
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h3 id="modalTitle">Project Preview</h3>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <p id="modalSummary"></p>
+      <p class="modal-note">Replace this preview button in <code>index.html</code> with an <code>&lt;a href="https://your-live-demo-url"&gt;</code> once deployed.</p>
+    </div>
+  </div>
+
+  <!-- Back-to-top button -->
+  <button type="button" class="totop" id="toTopBtn" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Footer -->
+  <footer>
+    <p>© <span id="year">2026</span> Bakuru Gayathri</p>
+    <p class="footer-tag">Designed with motion, built to stay clear.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
